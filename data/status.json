@@ -65,11 +65,11 @@
     },
     "market": {
       "status": "success",
-      "rows": 24288,
-      "started_at": "2026-12-06T11:20:21+08:00",
-      "finished_at": "2026-12-06T11:20:44+08:00",
-      "latest_date": "20261204",
-      "total_cached_rows": 34283,
+      "rows": 24291,
+      "started_at": "2026-12-07T11:37:38+08:00",
+      "finished_at": "2026-12-07T11:38:00+08:00",
+      "latest_date": "20261207",
+      "total_cached_rows": 34286,
       "symbols": {
         "000001.SH": {
           "status": "failed",
@@ -112,7 +112,7 @@
         },
         "DX-Y.NYB": {
           "status": "success",
-          "rows": 1743,
+          "rows": 1744,
           "source": "Yahoo Finance / yfinance"
         },
         "AAPL": {
@@ -157,22 +157,22 @@
         },
         "005930.KS": {
           "status": "success",
-          "rows": 1697,
+          "rows": 1698,
           "source": "Yahoo Finance / yfinance"
         },
         "000660.KS": {
           "status": "success",
-          "rows": 1697,
+          "rows": 1698,
           "source": "Yahoo Finance / yfinance"
         }
       },
-      "cached_rows": 34283
+      "cached_rows": 34286
     },
     "global_macro": {
       "status": "success",
       "rows": 2,
-      "started_at": "2026-12-06T11:20:44+08:00",
-      "finished_at": "2026-12-06T11:29:58+08:00",
+      "started_at": "2026-12-07T11:38:00+08:00",
+      "finished_at": "2026-12-07T11:47:14+08:00",
       "latest_date": "20261203",
       "total_cached_rows": 188,
       "source_details": {
@@ -207,8 +207,8 @@
     "deviation": {
       "status": "success",
       "rows": 1760,
-      "started_at": "2026-12-06T11:29:58+08:00",
-      "finished_at": "2026-12-06T11:29:58+08:00",
+      "started_at": "2026-12-07T11:47:14+08:00",
+      "finished_at": "2026-12-07T11:47:14+08:00",
       "latest_date": "20261113",
       "total_cached_rows": 1760,
       "method": "(指数收盘/10周或20周均线-1)×100%",
@@ -312,7 +312,7 @@
       "latest_date": "20260721"
     }
   },
-  "updated_at": "2026-12-07T02:51:43+08:00",
-  "overall_status": "partial",
-  "last_update_mode": "evening"
+  "updated_at": "2026-12-07T11:37:38+08:00",
+  "overall_status": "success",
+  "last_update_mode": "global"
 }
