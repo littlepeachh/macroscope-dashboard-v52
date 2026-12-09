@@ -65,11 +65,11 @@
     },
     "market": {
       "status": "success",
-      "rows": 24319,
-      "started_at": "2026-12-09T14:50:37+08:00",
-      "finished_at": "2026-12-09T14:51:00+08:00",
+      "rows": 24330,
+      "started_at": "2026-12-10T07:40:55+08:00",
+      "finished_at": "2026-12-10T07:41:17+08:00",
       "latest_date": "20261209",
-      "total_cached_rows": 34315,
+      "total_cached_rows": 34326,
       "symbols": {
         "000001.SH": {
           "status": "failed",
@@ -97,17 +97,17 @@
         },
         "^IXIC": {
           "status": "success",
-          "rows": 1743,
+          "rows": 1744,
           "source": "Yahoo Finance / yfinance"
         },
         "^GSPC": {
           "status": "success",
-          "rows": 1743,
+          "rows": 1744,
           "source": "Yahoo Finance / yfinance"
         },
         "^DJI": {
           "status": "success",
-          "rows": 1743,
+          "rows": 1744,
           "source": "Yahoo Finance / yfinance"
         },
         "DX-Y.NYB": {
@@ -117,42 +117,42 @@
         },
         "AAPL": {
           "status": "success",
-          "rows": 1743,
+          "rows": 1744,
           "source": "Yahoo Finance / yfinance"
         },
         "MSFT": {
           "status": "success",
-          "rows": 1743,
+          "rows": 1744,
           "source": "Yahoo Finance / yfinance"
         },
         "NVDA": {
           "status": "success",
-          "rows": 1743,
+          "rows": 1744,
           "source": "Yahoo Finance / yfinance"
         },
         "AMZN": {
           "status": "success",
-          "rows": 1743,
+          "rows": 1744,
           "source": "Yahoo Finance / yfinance"
         },
         "GOOGL": {
           "status": "success",
-          "rows": 1743,
+          "rows": 1744,
           "source": "Yahoo Finance / yfinance"
         },
         "META": {
           "status": "success",
-          "rows": 1743,
+          "rows": 1744,
           "source": "Yahoo Finance / yfinance"
         },
         "TSLA": {
           "status": "success",
-          "rows": 1743,
+          "rows": 1744,
           "source": "Yahoo Finance / yfinance"
         },
         "MU": {
           "status": "success",
-          "rows": 1743,
+          "rows": 1744,
           "source": "Yahoo Finance / yfinance"
         },
         "005930.KS": {
@@ -166,7 +166,7 @@
           "source": "Yahoo Finance / yfinance"
         }
       },
-      "cached_rows": 34315
+      "cached_rows": 34326
     },
     "global_macro": {
       "status": "success",
@@ -207,8 +207,8 @@
     "deviation": {
       "status": "success",
       "rows": 1760,
-      "started_at": "2026-12-09T15:00:14+08:00",
-      "finished_at": "2026-12-09T15:00:14+08:00",
+      "started_at": "2026-12-10T07:41:41+08:00",
+      "finished_at": "2026-12-10T07:41:41+08:00",
       "latest_date": "20261113",
       "total_cached_rows": 1760,
       "method": "(指数收盘/10周或20周均线-1)×100%",
@@ -244,10 +244,10 @@
     "valuation": {
       "status": "success",
       "rows": 765,
-      "started_at": "2026-12-09T04:48:33+08:00",
-      "finished_at": "2026-12-09T04:48:58+08:00",
-      "latest_date": "20261208",
-      "total_cached_rows": 23676,
+      "started_at": "2026-12-10T07:41:17+08:00",
+      "finished_at": "2026-12-10T07:41:41+08:00",
+      "latest_date": "20261209",
+      "total_cached_rows": 23679,
       "indices": {
         "000001.SH": {
           "status": "failed",
@@ -281,13 +281,13 @@
           "source": "乐咕乐股 / AKShare"
         }
       },
-      "cached_rows": 23676
+      "cached_rows": 23679
     },
     "sentiment": {
       "status": "partial",
       "rows": 0,
-      "started_at": "2026-12-09T04:48:58+08:00",
-      "finished_at": "2026-12-09T04:48:58+08:00",
+      "started_at": "2026-12-10T07:41:41+08:00",
+      "finished_at": "2026-12-10T07:41:41+08:00",
       "latest_date": "20261030",
       "total_cached_rows": 51,
       "skipped": true,
@@ -312,7 +312,7 @@
       "latest_date": "20260721"
     }
   },
-  "updated_at": "2026-12-09T22:40:42+08:00",
-  "overall_status": "partial",
-  "last_update_mode": "macro"
+  "updated_at": "2026-12-10T07:40:55+08:00",
+  "overall_status": "success",
+  "last_update_mode": "close"
 }
