@@ -66,8 +66,8 @@
     "market": {
       "status": "success",
       "rows": 24484,
-      "started_at": "2026-12-25T10:39:49+08:00",
-      "finished_at": "2026-12-25T10:40:10+08:00",
+      "started_at": "2026-12-25T23:56:55+08:00",
+      "finished_at": "2026-12-25T23:57:18+08:00",
       "latest_date": "20261224",
       "total_cached_rows": 34481,
       "symbols": {
@@ -207,8 +207,8 @@
     "deviation": {
       "status": "success",
       "rows": 1760,
-      "started_at": "2026-12-25T10:49:24+08:00",
-      "finished_at": "2026-12-25T10:49:24+08:00",
+      "started_at": "2026-12-25T23:58:55+08:00",
+      "finished_at": "2026-12-25T23:58:55+08:00",
       "latest_date": "20261113",
       "total_cached_rows": 1760,
       "method": "(指数收盘/10周或20周均线-1)×100%",
@@ -244,10 +244,10 @@
     "valuation": {
       "status": "success",
       "rows": 765,
-      "started_at": "2026-12-24T23:54:19+08:00",
-      "finished_at": "2026-12-24T23:54:41+08:00",
-      "latest_date": "20261224",
-      "total_cached_rows": 23712,
+      "started_at": "2026-12-25T23:57:18+08:00",
+      "finished_at": "2026-12-25T23:57:42+08:00",
+      "latest_date": "20261225",
+      "total_cached_rows": 23715,
       "indices": {
         "000001.SH": {
           "status": "failed",
@@ -281,13 +281,13 @@
           "source": "乐咕乐股 / AKShare"
         }
       },
-      "cached_rows": 23712
+      "cached_rows": 23715
     },
     "sentiment": {
       "status": "failed",
       "rows": 0,
-      "started_at": "2026-12-24T23:54:41+08:00",
-      "finished_at": "2026-12-24T23:55:37+08:00",
+      "started_at": "2026-12-25T23:57:42+08:00",
+      "finished_at": "2026-12-25T23:58:55+08:00",
       "error": "DataFetchError(\"A股实时行情失败: 东方财富沪深京A股实时行情: Push2RateLimitError('东方财富 push2 行情服务器断开了连接，通常是短时间内请求过多，当前 IP 被临时限流。首次限流一般约 5 分钟后恢复，反复触发后可能需要 40 分钟以上；等待期间不要重复调用东方财富的行情接口，否则会延长限流。') | 新浪沪深京A股实时行情: 当前AKShare版本无此接口 | 东方财富沪深A股分市场行情: DataFetchError('数据源返回空表')\")"
     },
     "crowding": {
@@ -309,7 +309,7 @@
       "latest_date": "20260721"
     }
   },
-  "updated_at": "2026-12-25T16:53:29+08:00",
+  "updated_at": "2026-12-25T23:56:55+08:00",
   "overall_status": "partial",
-  "last_update_mode": "macro"
+  "last_update_mode": "close"
 }
