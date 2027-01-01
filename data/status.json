@@ -66,8 +66,8 @@
     "market": {
       "status": "success",
       "rows": 24538,
-      "started_at": "2027-01-01T10:54:38+08:00",
-      "finished_at": "2027-01-01T10:55:00+08:00",
+      "started_at": "2027-01-02T00:53:55+08:00",
+      "finished_at": "2027-01-02T00:54:18+08:00",
       "latest_date": "20261231",
       "total_cached_rows": 34536,
       "symbols": {
@@ -207,8 +207,8 @@
     "deviation": {
       "status": "success",
       "rows": 1760,
-      "started_at": "2027-01-01T11:04:13+08:00",
-      "finished_at": "2027-01-01T11:04:13+08:00",
+      "started_at": "2027-01-02T00:54:42+08:00",
+      "finished_at": "2027-01-02T00:54:42+08:00",
       "latest_date": "20261113",
       "total_cached_rows": 1760,
       "method": "(指数收盘/10周或20周均线-1)×100%",
@@ -244,8 +244,8 @@
     "valuation": {
       "status": "success",
       "rows": 765,
-      "started_at": "2027-01-01T00:42:20+08:00",
-      "finished_at": "2027-01-01T00:42:44+08:00",
+      "started_at": "2027-01-02T00:54:18+08:00",
+      "finished_at": "2027-01-02T00:54:42+08:00",
       "latest_date": "20261231",
       "total_cached_rows": 23727,
       "indices": {
@@ -286,8 +286,8 @@
     "sentiment": {
       "status": "partial",
       "rows": 0,
-      "started_at": "2027-01-01T00:42:44+08:00",
-      "finished_at": "2027-01-01T00:42:44+08:00",
+      "started_at": "2027-01-02T00:54:42+08:00",
+      "finished_at": "2027-01-02T00:54:42+08:00",
       "latest_date": "20261030",
       "total_cached_rows": 51,
       "skipped": true,
@@ -312,7 +312,7 @@
       "latest_date": "20260721"
     }
   },
-  "updated_at": "2027-01-01T17:38:11+08:00",
-  "overall_status": "partial",
-  "last_update_mode": "macro"
+  "updated_at": "2027-01-02T00:53:55+08:00",
+  "overall_status": "success",
+  "last_update_mode": "close"
 }
